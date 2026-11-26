@@ -1964,7 +1964,7 @@ GameObject:
   - component: {fileID: 370352085985126579}
   - component: {fileID: 8450368722720160549}
   m_Layer: 0
-  m_Name: 04_Box_Red
+  m_Name: kutas w dupie
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
