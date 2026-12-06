@@ -1,3 +1,4 @@
+using Unity.Cinemachine;
 using UnityEngine;
 using UnityEngine.InputSystem; 
 
@@ -27,6 +28,13 @@ public class ball_movement : MonoBehaviour
         if(Keyboard.current.aKey.isPressed) inputMovement.y=-1f;
 
         Vector3 ballVelocity = rb.linearVelocity.normalized;
+        if(ballVelocity.AlmostZero())
+        {
+            float x = Random.Range(0f, 1f);
+            float y = Random.Range(0f, 1f);
+            float z = Random.Range(0f, 1f);
+            ballVelocity = new Vector3(x, y, z);
+        }
         Vector3 movementForward = ballVelocity * inputMovement.x * forwardForceMultiplier * Time.fixedDeltaTime;
         Vector3 movementSideways = Vector3.Cross(ballVelocity, Vector3.up) * sidewaysForceMultiplier * -inputMovement.y * Time.fixedDeltaTime;
         Vector3 movement = movementForward + movementSideways;
