@@ -8,7 +8,7 @@ public class game_lost : MonoBehaviour
     [SerializeField] public TMP_Text loseText;
 
     private bool lost = false;
-    private int counting = 50;
+    private int counting = 200;
     void Start()
     {
         rb = GetComponent<Rigidbody>();
@@ -35,6 +35,7 @@ public class game_lost : MonoBehaviour
         if(rb.transform.position.y < -20)
         {
             loseText.gameObject.SetActive(true);
+            lost = true;
         }
     }
 }
