@@ -505,8 +505,8 @@ MonoBehaviour:
   propellerFR: {fileID: 1007392875}
   propellerBR: {fileID: 468196259}
   propellerBL: {fileID: 1873949680}
-  propellerSpeed: 2
-  k: 3
+  propellerSpeed: 12
+  angularVelocityFactor: 0
 --- !u!54 &930564453
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -551,7 +551,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8be9573813c144f81b742cd2801fa779, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  k: 0.01
+  airResistanceFactor: 0
 --- !u!1 &949298621
 GameObject:
   m_ObjectHideFlags: 0
