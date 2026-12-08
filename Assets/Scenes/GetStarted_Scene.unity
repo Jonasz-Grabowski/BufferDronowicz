@@ -1231,13 +1231,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1668734351}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.030843573, y: 0.7064338, z: -0.030843573, w: 0.7064338}
-  m_LocalPosition: {x: -5, y: 5, z: 0}
+  m_LocalRotation: {x: 0.06162845, y: 0.70441604, z: -0.06162845, w: 0.70441604}
+  m_LocalPosition: {x: -5, y: 8, z: 0}
   m_LocalScale: {x: 0.3336375, y: 0.8207763, z: 0.43775627}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 8478943806253843060}
-  m_LocalEulerAnglesHint: {x: 5, y: 90, z: 0}
+  m_LocalEulerAnglesHint: {x: 10, y: 90, z: 0}
 --- !u!1 &1673695392
 GameObject:
   m_ObjectHideFlags: 0
@@ -1993,7 +1993,6 @@ GameObject:
   - component: {fileID: 1926289588246604062}
   - component: {fileID: 4422386835341712852}
   - component: {fileID: 3620356314258373821}
-  - component: {fileID: 4422386835341712853}
   - component: {fileID: 4422386835341712854}
   m_Layer: 0
   m_Name: 03_Box_Orange
@@ -2240,20 +2239,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!114 &4422386835341712853
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2765075023302999041}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c62c0cd92849a724999484afe24abcca, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::movement
-  speed: 10
-  m: 0.1
 --- !u!54 &4422386835341712854
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -2742,7 +2727,6 @@ GameObject:
   - component: {fileID: 1273532805666999874}
   - component: {fileID: 9100555754741912203}
   - component: {fileID: 9100555754741912210}
-  - component: {fileID: 9100555754741912209}
   m_Layer: 0
   m_Name: 02_Box_Orange
   m_TagString: Untagged
@@ -2807,7 +2791,7 @@ Transform:
   m_GameObject: {fileID: 85419109792143243}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 6.64, z: -4.18}
+  m_LocalPosition: {x: 0, y: 8.41, z: -4.18}
   m_LocalScale: {x: 3, y: 0.5, z: 3}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -2973,20 +2957,6 @@ Rigidbody:
   m_Interpolate: 2
   m_Constraints: 0
   m_CollisionDetection: 0
---- !u!114 &9100555754741912209
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8430874366861314096}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c62c0cd92849a724999484afe24abcca, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: '::'
-  speed: 10
-  m: 0.1
 --- !u!143 &9100555754741912210
 CharacterController:
   m_ObjectHideFlags: 0
